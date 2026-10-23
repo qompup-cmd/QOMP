@@ -427,3 +427,9 @@ html.embebido .lang-btn { font-size: 0.75rem; padding: 3px 10px; }
 /* Referencia bibliografica y enlaces multiples en tarjetas de noticia */
 .noticia__ref { margin: 10px 0 0; font-size: 0.85rem; color: var(--texto-suave); }
 .noticia__cuerpo .tarjeta__enlace { display: block; margin-top: 10px; }
+
+/* Banda del banner institucional (portada) */
+.banner-qomp { display: block; background: #0b1533; }
+.banner-qomp img { display: block; width: 100%; height: auto; max-height: 340px;
+  object-fit: cover; object-position: center; }
+@media (max-width: 720px) { .banner-qomp img { max-height: 200px; } }
